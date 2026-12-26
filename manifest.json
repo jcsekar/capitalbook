@@ -1,0 +1,17 @@
+{
+  "name": "CapitalBook — Private Lending & Interest Ledger",
+  "short_name": "CapitalBook",
+  "description": "Mobile-first local ledger for client capital, monthly anniversary interest, collections, bank/GPay/cash tracking, and Excel export.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f5",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
